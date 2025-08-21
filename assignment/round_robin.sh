@@ -31,12 +31,6 @@ for((i=1; i<n; i++)); do
     for((j=0; j<n-i; j++)); do
         if(( at[j] > at[j+1] )); then
             do_swap $j
-        elif(( at[j] == at[j+1] )); then
-            if(( bt[j] > bt[j+1] )); then
-                do_swap $j
-            elif(( bt[j] == bt[j+1] && pid[j] > pid[j+1] )); then
-                do_swap $j
-            fi
         fi
     done
 done
